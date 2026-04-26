@@ -1,6 +1,12 @@
 ### Hi everyone! 👋
+
 ### I'm now a student in ECUST,and on github i want to update some interesting things.
+
 ### Ummm..It will be long before that happens.So forget me.If you need to know me,you'll. 
+
+### 大家好！目前我只是一个学生，也许会在`github`上上传一些有意思的东西，只是估计很久才能实现。如果你需要知道我的话，那么迟早会的。
+
+
 <!--
 **yangheqaz/yangheqaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
