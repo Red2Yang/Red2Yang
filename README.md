@@ -6,6 +6,8 @@
 
 ### 大家好！目前我只是一个学生，也许会在`github`上上传一些有意思的东西，只是估计很久才能实现。如果你需要知道我的话，那么迟早会的。
 
+[MY BLOG](https://red2yang.github.io/blog/)
+[MY REPO](https://github.com/Red2Yang?tab=repositories)
 
 <!--
 **yangheqaz/yangheqaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
